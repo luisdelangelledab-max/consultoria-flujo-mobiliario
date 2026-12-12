@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Consultoría de flujo para mobiliario</title>
+  <meta name="description" content="Consultoría para fabricantes y equipos de diseño e ingeniería de mobiliario. Primero se lee el flujo del equipo; después se adapta o se crea una herramienta.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="consultoria.css?v=planta">
+</head>
+<body>
+  <a class="skip" href="#metodo">Saltar al método</a>
+  <canvas id="nerve" class="nerve" aria-hidden="true"></canvas>
+
+  <header class="station hero" id="inicio" data-step="inicio">
+    <div class="frame">
+    <img class="scene" alt="" src="img/hero.jpg?v=planta">
+    <div class="sheet-copy">
+    <p class="hero-mark" aria-hidden="true"><span class="hero-ring"></span></p>
+    <p class="kicker">Consultoría de mobiliario</p>
+    <h1>
+      <span class="line line-a"><span class="run">Para fabricantes y equipos de diseño e ingeniería de mobiliario.</span></span>
+      <span class="line line-b"><span class="run">El flujo desordenado se atiende <em>en una junta</em>.</span></span>
+      <span class="line line-c"><span class="run">antes de elegir una herramienta</span></span>
+    </h1>
+    <p class="lede hero-rest">La automatización sigue al modo de trabajo de ese equipo y a los insumos de ese flujo. No es un paquete genérico.</p>
+    <a class="cta hero-rest" href="#contacto">Agendar un diagnóstico del flujo</a>
+      </div>
+    </div>
+  </header>
+
+  <nav class="index" id="index" aria-label="Grupos de herramientas">
+    <a href="#creador" data-group="entender">Entender el proyecto</a>
+    <a href="#cotizador" data-group="costear">Costear y programar</a>
+    <a href="#flujos" data-group="automatizar">Automatizar el flujo del cliente</a>
+  </nav>
+
+  <main>
+    <section class="station" id="metodo" data-step="metodo">
+    <div class="frame">
+      <img class="scene" alt="" src="img/metodo.jpg">
+      <div class="sheet-copy">
+        <p class="group">Método</p>
+        <h2>Primero el flujo, después la herramienta.</h2>
+        <ol class="steps">
+          <li>Junta, conversación o lista de problemas del equipo.</li>
+          <li>Lectura del flujo de trabajo completo.</li>
+          <li>Decisión: adaptar una herramienta existente o construir una nueva.</li>
+          <li>Insumos puntuales de ese flujo. Sin ellos, la herramienta no corre.</li>
+        </ol>
+      </div>
+    </div>
+    </section>
+
+    <section class="station" id="creador" data-step="creador" data-group="entender">
+    <div class="frame">
+      <img class="scene" alt="" src="img/creador.jpg">
+      <div class="sheet-copy">
+        <p class="group">Entender el proyecto</p>
+        <h2>Creador de presentaciones</h2>
+        <p>Un proyecto de mobiliario puede quedar en una presentación HTML para el cliente o para el equipo: dashboard, catálogo, matriz de riesgos, cronograma, taller y lista de materiales. Ese formato ya se usó en un proyecto de mobiliario comercial y puede aplicarse a otro.</p>
+        <p class="attr"><span>Entrada</span> material del proyecto <span aria-hidden="true">→</span> <span>Salida</span> presentación HTML con esos seis bloques</p>
+        <p class="evidence">Caso demostrado</p>
+      </div>
+    </div>
+    </section>
+
+    <section class="station" id="pmsmart" data-step="pmsmart" data-group="entender">
+    <div class="frame">
+      <img class="scene" alt="" src="img/pmsmart.jpg">
+      <div class="sheet-copy">
+        <p class="group">Entender el proyecto</p>
+        <h2>PM Smart</h2>
+        <p>Recibe la documentación de un proyecto y la ordena para que un project manager revise el catálogo de conceptos y reparta el trabajo de diseño y de ingeniería. La skill está en una primera fase. La aplicación todavía no existe.</p>
+        <p class="attr"><span>Entrada</span> documentación del proyecto <span aria-hidden="true">→</span> <span>Salida</span> archivo ordenado para coordinar al equipo</p>
+        <p class="evidence">No localizado en el corpus</p>
+      </div>
+    </div>
+    </section>
+
+    <section class="station" id="asistente" data-step="asistente" data-group="entender">
+    <div class="frame">
+      <img class="scene" alt="" src="img/asistente.jpg">
+      <div class="sheet-copy">
+        <p class="group">Entender el proyecto</p>
+        <h2>Asistente documental</h2>
+        <p>Ingeniería pide a diseño, con una solicitud estructurada, lo que falta antes de empezar. El paquete se inventaría, se separa diseño de ingeniería y se señalan los faltantes. No modifica diseños, no aprueba liberaciones y no fabrica. El nombre de esta sección no es el título de la skill que hoy hace esa función.</p>
+        <p class="attr"><span>Entrada</span> paquete documental del proyecto <span aria-hidden="true">→</span> <span>Salida</span> inventario, faltantes y bloqueos</p>
+        <p class="evidence">Nombre público, skill distinta</p>
+      </div>
+    </div>
+    </section>
+
+    <section class="station" id="cotizador" data-step="cotizador" data-group="costear">
+    <div class="frame">
+      <img class="scene" alt="" src="img/cotizador.jpg">
+      <div class="sheet-copy">
+        <p class="group">Costear y programar</p>
+        <h2>Cotizador</h2>
+        <p>Con la evidencia técnica y comercial arma una cotización: alcance, cantidades, costo cargado, riesgo, margen, impuestos y oferta. No inventa precios. La aprobación sigue siendo de una persona. En este relato, PM Smart es el paso anterior. La skill no declara que lea ese archivo por sí sola.</p>
+        <p class="attr"><span>Entrada</span> evidencia técnica y comercial <span aria-hidden="true">→</span> <span>Salida</span> cotización estructurada, pendiente de revisión humana</p>
+        <p class="evidence">Skill en uso</p>
+      </div>
+    </div>
+    </section>
+
+    <section class="station" id="suite" data-step="suite" data-group="costear">
+    <div class="frame">
+      <img class="scene" alt="" src="img/suite.jpg">
+      <div class="sheet-copy">
+        <p class="group">Costear y programar</p>
+        <h2>Suite de costos</h2>
+        <p>Toma tres archivos de fabricación: un reporte de costos, un listado de partes y un PDF de tiempo de corte. Los reconoce por su contenido, aunque cambien de nombre, y los reúne en un libro de cinco hojas con fórmulas vinculadas y bloqueos.</p>
+        <p class="attr"><span>Entrada</span> reporte de costos, listado de partes y PDF de tiempo de corte <span aria-hidden="true">→</span> <span>Salida</span> libro de cinco hojas</p>
+        <p class="evidence">Skill en uso</p>
+      </div>
+    </div>
+    </section>
+
+    <section class="station" id="gantt" data-step="gantt" data-group="costear">
+    <div class="frame">
+      <img class="scene" alt="" src="img/gantt.jpg">
+      <div class="sheet-copy">
+        <p class="group">Costear y programar</p>
+        <h2>Gantt Craft</h2>
+        <p>El propósito pedido es un diagrama de Gantt para evaluar tiempos y entregar fechas al cliente o al equipo. El nombre no está en el corpus y no hay un enlace verificado con la suite de costos.</p>
+        <p class="attr"><span>Entrada</span> información de tiempos <span aria-hidden="true">→</span> <span>Salida</span> fechas para el cliente o el equipo</p>
+        <p class="evidence">No localizado en el corpus</p>
+      </div>
+    </div>
+    </section>
+
+    <section class="station" id="bom" data-step="bom" data-group="costear">
+    <div class="frame">
+      <img class="scene" alt="" src="img/bom.jpg">
+      <div class="sheet-copy">
+        <p class="group">Costear y programar</p>
+        <h2>BOM App Engine</h2>
+        <p>Muestra la lista de materiales de un Excel exportado desde Odoo y permite revisarla por orden de manufactura. Si falta una columna obligatoria, rechaza el archivo. Las obligatorias son Producto, Cantidad a producir, Componentes/Producto, Componentes/Demanda y Componentes/Unidad. Proveedor y costo del componente son opcionales.</p>
+        <p class="attr"><span>Entrada</span> Excel de Odoo con esas columnas <span aria-hidden="true">→</span> <span>Salida</span> materiales revisables por orden de manufactura</p>
+        <p class="evidence">Caso demostrado</p>
+      </div>
+    </div>
+    </section>
+
+    <section class="station" id="flujos" data-step="flujos" data-group="automatizar">
+    <div class="frame">
+      <img class="scene" alt="" src="img/flujos.jpg">
+      <div class="sheet-copy">
+        <p class="group">Automatizar el flujo del cliente</p>
+        <h2>Desarrollo de flujos</h2>
+        <p>Si el equipo ya trabaja sobre una base, la automatización parte de esa base y llega hasta donde el cliente decida. No cubre la planta entera. El ejemplo documentado es el paquete de producción y maquinado desde Cabinet Vision. El nombre de esta sección no es el de esa skill.</p>
+        <p class="attr"><span>Entrada</span> la base de trabajo que el cliente ya usa <span aria-hidden="true">→</span> <span>Salida</span> un flujo acotado a esa base</p>
+        <p class="evidence">Nombre público, skill distinta</p>
+      </div>
+    </div>
+    </section>
+
+    <section class="station" id="incidencias" data-step="incidencias" data-group="automatizar">
+    <div class="frame">
+      <img class="scene" alt="" src="img/incidencias.jpg">
+      <div class="sheet-copy">
+        <p class="group">Automatizar el flujo del cliente</p>
+        <h2>Bulldog Incidencias</h2>
+        <p>El relato, todavía no localizado en el corpus, es este: un líder describe una incidencia en audio, el sistema la estructura con un formato fijo y la guarda con las de su equipo para ligarla, revisarla y cerrarla en una junta. No hay capturas ni un flujo documentado que mostrar.</p>
+        <p class="attr"><span>Entrada</span> relato de una incidencia <span aria-hidden="true">→</span> <span>Salida</span> registro del equipo para una junta</p>
+        <p class="evidence">No localizado en el corpus</p>
+      </div>
+    </div>
+    </section>
+
+    <section class="station station-close" id="cierre" data-step="cierre">
+    <div class="frame">
+      <img class="scene" alt="" src="img/cierre.jpg">
+      <div class="sheet-copy">
+        <p class="group">Cierre</p>
+        <h2>Lo que el flujo necesita, o una herramienta nueva.</h2>
+        <p>La consultoría no entrega el paquete completo de herramientas a todo cliente. Entrega las que el flujo necesita, o una nueva.</p>
+        <div id="contacto">
+          <p class="contact-label">Diagnóstico del flujo</p>
+          <p>Correo: pendiente de confirmar.</p>
+          <p>Teléfono: pendiente de confirmar.</p>
+        </div>
+      </div>
+    </div>
+    </section>
+  </main>
+
+  <script src="consultoria.js"></script>
+</body>
+</html>
+<!-- 12 de diciembre de 2026. spec: MASTER-PROMPT-SITIO-CONSULTORIA.md -->
