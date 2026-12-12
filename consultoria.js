@@ -41,15 +41,16 @@ function paintHero(section) {
       run.style.transform = "none";
       return;
     }
-    const local = clamp((progress - gates[index]) / 0.16, 0, 1);
-    const eased = 1 - Math.pow(1 - local, 3);
+    const local = clamp((progress - gates[index]) / 0.42, 0, 1);
+    const eased = local * local * (3 - 2 * local);
     run.style.opacity = eased.toFixed(3);
     run.style.transform = `translateX(${((1 - eased) * 34).toFixed(2)}vw)`;
   });
   section.querySelectorAll(".hero-rest").forEach((node) => {
-    const on = reduced || progress > 0.52;
-    node.style.opacity = on ? "1" : "0";
-    node.style.transform = on || reduced ? "none" : "translateY(18px)";
+    const local = reduced ? 1 : clamp((progress - 0.62) / 0.24, 0, 1);
+    const eased = local * local * (3 - 2 * local);
+    node.style.opacity = eased.toFixed(3);
+    node.style.transform = eased >= 1 ? "none" : `translateY(${((1 - eased) * 18).toFixed(1)}px)`;
   });
   return leave;
 }
